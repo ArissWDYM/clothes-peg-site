@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>One Peg, Three Unexpected Uses — 3D Interactive Presentation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script defer src="./assets/index-DyrtcWSo.js"></script>
+  </head>
+  <body data-active-section="hero">
+    <div class="ambient-layer" aria-hidden="true">
+      <div class="ambient-grid"></div>
+      <div class="ambient-glow ambient-glow--top"></div>
+      <div class="ambient-glow ambient-glow--bottom"></div>
+      <div class="ambient-motes" id="ambient-motes"></div>
+    </div>
+
+    <canvas id="stage" aria-label="Interactive 3D wooden clothes peg showcase"></canvas>
+
+    <header class="topbar site-header">
+      <div class="brand-badge">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span id="brand-text">CLOTHES PEG &middot; 3D DECK</span>
+      </div>
+      <div class="topbar-actions">
+        <span class="slide-counter" id="slide-counter" aria-live="polite">01 / 06</span>
+        <button
+          type="button"
+          class="icon-btn"
+          id="btn-fullscreen"
+          aria-label="Toggle fullscreen mode"
+          title="Fullscreen (F)"
+        >
+          Fullscreen
+        </button>
+      </div>
+    </header>
+
+    <nav class="slide-rail" id="slide-rail" aria-label="Presentation sections"></nav>
+
+    <main id="story">
+      <section class="section section--hero" data-section="hero"></section>
+      <section class="section section--split section--card-left section--long" data-section="nail"></section>
+      <section class="section section--split section--card-left section--long" data-section="vent"></section>
+      <section class="section section--split section--card-right section--long" data-section="phone"></section>
+      <section class="section section--summary" data-section="summary"></section>
+      <section class="section section--play" data-section="play"></section>
+    </main>
+
+    <div class="presenter-bar" role="region" aria-label="Slide navigation controls">
+      <button type="button" class="nav-btn" id="btn-prev" aria-label="Previous slide">&uarr; Prev</button>
+      <span class="key-hint" id="key-hint" aria-hidden="true">&uarr; / &darr; &middot; Space &middot; A Autoplay &middot; 1&ndash;6 &middot; F</span>
+      <button type="button" class="nav-btn nav-btn--primary" id="btn-next" aria-label="Next slide">Next &darr;</button>
+    </div>
+
+  </body>
+</html>
